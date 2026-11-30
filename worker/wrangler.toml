@@ -1,0 +1,11 @@
+name = "ibk-lifeline"
+main = "lifeline.js"
+compatibility_date = "2026-01-01"
+
+# 机器 id 不是秘密，但也没必要公开：部署时改成你自己的
+[vars]
+IBK_MACHINE = "m_xxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+# 每 5 分钟一次：机器被 keepalive.py 主动暂停后，最迟 5 分钟内被叫醒
+[triggers]
+crons = ["*/5 * * * *"]
