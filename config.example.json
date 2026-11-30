@@ -1,0 +1,9 @@
+{
+  "machine_id": "m_xxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "api_key": "ibk_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "sleep_at_minutes": 462,
+  "hard_cap_minutes": 478,
+  "defer_max_minutes": 15,
+  "quiet_hours": ["07:30-08:30"],
+  "register_use": true
+}
